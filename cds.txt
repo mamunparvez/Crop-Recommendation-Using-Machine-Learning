@@ -1,0 +1,7 @@
+venv\Scripts\Activate.ps1
+venv\Scripts\Activate
+venv\Scripts\activate
+python app.py
+ * Running on http://127.0.0.1:5000
+ * Debugger PIN: xxxx
+http://127.0.0.1:5000
